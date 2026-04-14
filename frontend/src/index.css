@@ -1,0 +1,26 @@
+/* 🚀 ADD THESE THREE LINES AT THE VERY TOP */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  /* We add this to ensure the dark theme background from the design is the default */
+  background-color: #020617; 
+  color: #f1f5f9;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Optional: Smooth transitions for the entire app */
+* {
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
